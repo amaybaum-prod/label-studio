@@ -61,7 +61,7 @@ colorama>=0.4.4
 boxing>=0.1.4
 redis~=3.5
 sentry-sdk>=1.1.0
-launchdarkly-server-sdk==7.5.0
+launchdarkly-server-sdk==8.1.5
 python-json-logger==2.0.4
 
 label-studio-converter==0.0.57
